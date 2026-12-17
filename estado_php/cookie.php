@@ -24,7 +24,7 @@ setcookie("usuario", "Angie", time() + 60); //dura 60 segundos
 
 <body>
     <h1>COOKIE CREADA</h1>
-    <p>Se ha guardado una cookie con el nombre del usuario</p>
+    <p>Se ha guardado una cookiee con el nombre del usuario</p>
     <a href="ver_cookie.php">Ver cookie</a>
 
 </body>
